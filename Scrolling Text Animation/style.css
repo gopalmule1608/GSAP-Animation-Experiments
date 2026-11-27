@@ -1,0 +1,55 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: monospace;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    background-color: black;
+}
+
+#page1,
+#page2,
+#page3 {
+    width: 100%;
+    height: 100vh;
+}
+
+#page2 {
+    display: flex;
+    align-items: center;
+    overflow-x: hidden;
+}
+
+#page2 #move {
+    background-color: rgb(235, 239, 230);
+    width: 100vw;
+    padding: 20px 10px;
+    display: flex;
+    gap: 1rem;
+    box-shadow: 1px 1px 30px white;
+}
+
+#page2 #marquee {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transform: translateX(-100%);
+
+}
+
+#page2 #marquee h1 {
+    font-size: 3vw;
+}
+
+#page2 #marquee img {
+    width: 6vw;
+}
